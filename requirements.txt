@@ -1,0 +1,37 @@
+# Web Framework
+fastapi==0.135.2
+uvicorn==0.42.0
+python-multipart==0.0.22
+starlette==1.0.0
+
+# Veri Doğrulama
+pydantic==2.12.5
+
+# Ortam Değişkenleri
+python-dotenv==1.2.2
+
+# Vektör Veritabanı
+qdrant-client==1.17.1
+
+# Embedding Modeli (Türkçe)
+sentence-transformers==5.3.0
+torch==2.11.0
+transformers==5.4.0
+tokenizers==0.22.2
+safetensors==0.7.0
+einops==0.8.2
+
+# Google Gemini LLM
+google-generativeai==0.8.6
+
+# PDF Ayrıştırma
+PyMuPDF==1.27.2.2
+
+# CSV / Excel Ayrıştırma
+pandas==3.0.1
+openpyxl==3.1.5
+
+# Yardımcı Kütüphaneler
+numpy==2.4.4
+httpx==0.28.1
+tqdm==4.67.3

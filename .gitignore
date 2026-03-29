@@ -1,0 +1,64 @@
+# ─── Ortam Değişkenleri ───────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+
+# ─── Sanal Ortam ──────────────────────────────────────────────────────────────
+venv/
+venv_*/
+.venv/
+env/
+ENV/
+
+# ─── Build / Dağıtım ──────────────────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+MANIFEST
+
+# ─── Test ve Coverage ─────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.log
+
+# ─── Jupyter Notebook ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ─── ML Model Cache (HuggingFace) ─────────────────────────────────────────────
+.cache/
+*.bin
+*.pt
+*.ckpt
+*.safetensors
+
+# ─── IDE / Editor ─────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── Proje'ye Özgü ────────────────────────────────────────────────────────────
+# Test için kullanılan PDF/CSV/Excel dosyaları
+*.pdf
+*.csv
+*.xlsx
+*.xls
+
+# Qdrant yerel veritabanı (eğer local storage kullanılıyorsa)
+qdrant_storage/
