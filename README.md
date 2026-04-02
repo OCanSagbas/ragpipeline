@@ -1,6 +1,6 @@
 # 🔍 RAG Pipeline — Türkçe Belge Arama ve Yanıt Servisi
 
-Retrieval-Augmented Generation (RAG) mimarisi üzerine kurulu, Qdrant vektör veritabanı ve Google Gemini LLM'i kullanan bir belge yükleme ve akıllı sorgulama servisidir. PDF, CSV ve Excel dosyalarını destekler.
+Retrieval-Augmented Generation mimarisi üzerine kurulu, Qdrant vektör veritabanı ve Google Gemini LLM'i kullanan bir belge yükleme ve akıllı sorgulama servisidir. PDF, CSV ve Excel dosyalarını destekler.
 
 ---
 
